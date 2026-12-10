@@ -57,6 +57,11 @@ export default function App() {
       </AppBar>
 
       <Container maxWidth="sm" sx={{ mt: 3, mb: 5 }}>
+        <Box sx={{ textAlign: "center", mt: 2 }}>
+  <Typography variant="body2" color="success.main" fontWeight="bold">
+    🚀 Updated with GitOps Automation!
+  </Typography>
+</Box>
         {page === "home" && (
           <>
             <Paper
